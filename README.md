@@ -9,6 +9,7 @@ Links: [LinkedIn](https://www.linkedin.com/in/ksurbhii1982) | [Google Scholar](h
 ## Repositories
 
 - [**HE-MOFs**](https://github.com/fvnper/HE-MOFs): Structures, energies and Python code for predicting which lanthanide mixtures form stable high-entropy MOFs. Covers more than 27,000 metal arrangements screened with CHGNet, with selected structures checked against DFT. Includes the convex hull and metal-swapping code behind the paper's figures.
+- **[Machine-learned potentials for polyethylene](https://github.com/fvnper/polyolefin-deepmd)**: a workflow for training DeePMD models on polymer simulations and improving them with active learning (Python, C++, LAMMPS, DeePMD-kit)
 - [**Ice-water_protein_interface_MDsimulations**](https://github.com/fvnper/Ice-water_protein_interface_MDsimulations): C++ codes for analysing GROMACS simulations of a type III antifreeze protein and its T18N mutant at the ice-water interface. They identify ice with the q̄6 order parameter and measure hydrogen bonding, water structure and protein orientation.
 - [**PhD_courseworks**](https://github.com/fvnper/PhD_courseworks): Three Georgia Tech course projects in Python. They cover machine-learning models that predict phosphorus levels in treated wastewater (team project), microgrid design optimisation with Pyomo (team project), and a Hartree-Fock solver written from scratch and validated against Psi4. Each project has its own README, and the team projects list my contributions.
 
